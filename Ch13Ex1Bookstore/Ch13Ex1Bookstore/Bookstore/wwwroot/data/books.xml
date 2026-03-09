@@ -1,0 +1,265 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Books>
+  <Book>
+    <ID>1</ID>
+    <Title>1776</Title>
+    <Price>18</Price>
+    <Genre>History</Genre>
+    <Authors>
+      <Author>David McCullough</Author>
+    </Authors>
+  </Book>
+  <Book>
+    <ID>2</ID>
+    <Title>1984</Title>
+    <Price>5.5</Price>
+    <Genre>Science Fiction</Genre>
+    <Authors>
+      <Author>George Orwell</Author>
+    </Authors>
+  </Book>
+  <Book>
+    <ID>3</ID>
+    <Title>And Then There Were None</Title>
+    <Price>4.5</Price>
+    <Genre>Mystery</Genre>
+    <Authors>
+      <Author>Agatha Christie</Author>
+    </Authors>
+  </Book>
+  <Book>
+    <ID>4</ID>
+    <Title>Band of Brothers</Title>
+    <Price>11.5</Price>
+    <Genre>History</Genre>
+    <Authors>
+      <Author>Stephen E. Ambrose</Author>
+    </Authors>
+  </Book>
+  <Book>
+    <ID>5</ID>
+    <Title>Beloved</Title>
+    <Price>10.99</Price>
+    <Genre>Novel</Genre>
+    <Authors>
+      <Author>Toni Morrison</Author>
+    </Authors>
+  </Book>
+  <Book>
+    <ID>6</ID>
+    <Title>Between the World and Me</Title>
+    <Price>13.5</Price>
+    <Genre>Memoir</Genre>
+    <Authors>
+      <Author>Ta-Nehisi Coates</Author>
+    </Authors>
+  </Book>
+  <Book>
+    <ID>7</ID>
+    <Title>Bossypants</Title>
+    <Price>4.25</Price>
+    <Genre>Memoir</Genre>
+    <Authors>
+      <Author>Tina Fey</Author>
+    </Authors>
+  </Book>
+  <Book>
+    <ID>8</ID>
+    <Title>Brave New World</Title>
+    <Price>16.25</Price>
+    <Genre>Science Fiction</Genre>
+    <Authors>
+      <Author>Aldous Huxley</Author>
+    </Authors>
+  </Book>
+  <Book>
+    <ID>9</ID>
+    <Title>D-Day</Title>
+    <Price>15</Price>
+    <Genre>History</Genre>
+    <Authors>
+      <Author>Stephen E. Ambrose</Author>
+    </Authors>
+  </Book>
+  <Book>
+    <ID>10</ID>
+    <Title>Down and Out in Paris and London</Title>
+    <Price>12.5</Price>
+    <Genre>Memoir</Genre>
+    <Authors>
+      <Author>George Orwell</Author>
+    </Authors>
+  </Book>
+  <Book>
+    <ID>11</ID>
+    <Title>Dune</Title>
+    <Price>8.75</Price>
+    <Genre>Science Fiction</Genre>
+    <Authors>
+      <Author>Frank Herbert</Author>
+    </Authors>
+  </Book>
+  <Book>
+    <ID>12</ID>
+    <Title>Emma</Title>
+    <Price>9</Price>
+    <Genre>Novel</Genre>
+    <Authors>
+      <Author>Jane Austen</Author>
+    </Authors>
+  </Book>
+  <Book>
+    <ID>13</ID>
+    <Title>Frankenstein</Title>
+    <Price>6.5</Price>
+    <Genre>Science Fiction</Genre>
+    <Authors>
+      <Author>Mary Shelley</Author>
+    </Authors>
+  </Book>
+  <Book>
+    <ID>14</ID>
+    <Title>Go Tell it on the Mountain</Title>
+    <Price>10.25</Price>
+    <Genre>Novel</Genre>
+    <Authors>
+      <Author>James Baldwin</Author>
+    </Authors>
+  </Book>
+  <Book>
+    <ID>15</ID>
+    <Title>Guns, Germs, and Steel</Title>
+    <Price>15.5</Price>
+    <Genre>History</Genre>
+    <Authors>
+      <Author>Jared Diamond</Author>
+    </Authors>
+  </Book>
+  <Book>
+    <ID>16</ID>
+    <Title>Hunger</Title>
+    <Price>14.5</Price>
+    <Genre>Memoir</Genre>
+    <Authors>
+      <Author>Roxane Gay</Author>
+    </Authors>
+  </Book>
+  <Book>
+    <ID>17</ID>
+    <Title>Murder on the Orient Express</Title>
+    <Price>6.75</Price>
+    <Genre>Mystery</Genre>
+    <Authors>
+      <Author>Agatha Christie</Author>
+    </Authors>
+  </Book>
+  <Book>
+    <ID>18</ID>
+    <Title>Pride and Prejudice</Title>
+    <Price>8.5</Price>
+    <Genre>Novel</Genre>
+    <Authors>
+      <Author>Jane Austen</Author>
+    </Authors>
+  </Book>
+  <Book>
+    <ID>19</ID>
+    <Title>Rebecca</Title>
+    <Price>10.99</Price>
+    <Genre>Mystery</Genre>
+    <Authors>
+      <Author>Daphne Du Maurier</Author>
+    </Authors>
+  </Book>
+  <Book>
+    <ID>20</ID>
+    <Title>The Art of War</Title>
+    <Price>5.75</Price>
+    <Genre>History</Genre>
+    <Authors>
+      <Author>Sun Tzu</Author>
+    </Authors>
+  </Book>
+  <Book>
+    <ID>21</ID>
+    <Title>The Girl with the Dragon Tattoo</Title>
+    <Price>8.5</Price>
+    <Genre>Mystery</Genre>
+    <Authors>
+      <Author>Stieg Larsson</Author>
+    </Authors>
+  </Book>
+  <Book>
+    <ID>22</ID>
+    <Title>The Handmaid's Tale</Title>
+    <Price>12.5</Price>
+    <Genre>Science Fiction</Genre>
+    <Authors>
+      <Author>Margaret Atwood</Author>
+    </Authors>
+  </Book>
+  <Book>
+    <ID>23</ID>
+    <Title>The Maltese Falcon</Title>
+    <Price>10.99</Price>
+    <Genre>Mystery</Genre>
+    <Authors>
+      <Author>Dashiel Hammett</Author>
+    </Authors>
+  </Book>
+  <Book>
+    <ID>24</ID>
+    <Title>The New Jim Crow</Title>
+    <Price>13.75</Price>
+    <Genre>History</Genre>
+    <Authors>
+      <Author>Michelle Alexander</Author>
+    </Authors>
+  </Book>
+  <Book>
+    <ID>25</ID>
+    <Title>The Year of Magical Thinking</Title>
+    <Price>13.5</Price>
+    <Genre>Memoir</Genre>
+    <Authors>
+      <Author>Joan Didion</Author>
+    </Authors>
+  </Book>
+  <Book>
+    <ID>26</ID>
+    <Title>Wuthering Heights</Title>
+    <Price>9</Price>
+    <Genre>Novel</Genre>
+    <Authors>
+      <Author>Emily Bronte</Author>
+    </Authors>
+  </Book>
+  <Book>
+    <ID>27</ID>
+    <Title>Running With Scissors</Title>
+    <Price>11</Price>
+    <Genre>Memoir</Genre>
+    <Authors>
+      <Author>Augusten Burroughs</Author>
+    </Authors>
+  </Book>
+  <Book>
+    <ID>28</ID>
+    <Title>Pride and Prejudice and Zombies</Title>
+    <Price>8.75</Price>
+    <Genre>Novel</Genre>
+    <Authors>
+      <Author>Jane Austen</Author>
+      <Author>Seth Grahame-Smith</Author>
+    </Authors>
+  </Book>
+  <Book>
+    <ID>29</ID>
+    <Title>Harry Potter and the Sorcerer's Stone</Title>
+    <Price>9.75</Price>
+    <Genre>Novel</Genre>
+    <Authors>
+      <Author>JK Rowling</Author>
+    </Authors>
+  </Book>
+</Books>
